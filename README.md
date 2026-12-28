@@ -1,8 +1,8 @@
 # reply-check
 
-Checks a customer support reply against the store's rules before it is sent. For
-each rule it says if the reply covers it, gets it wrong or leaves it out, and it
-shows the sentence that proves it.
+AI that checks a customer support reply against the store's rules before it is
+sent. For each rule it says if the reply covers it, gets it wrong or leaves it
+out, and it shows the sentence that proves it.
 
 Use it when an AI writes your support replies and a wrong promise costs money.
 
