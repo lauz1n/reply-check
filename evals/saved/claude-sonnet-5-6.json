@@ -1,0 +1,406 @@
+{
+  "model": "claude-sonnet-5-6",
+  "savedOn": "2026-12-28",
+  "runs": 3,
+  "answers": {
+    "1fa74c0267e4d2ce-1-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"covered\",\"sentence\":1},{\"id\":\"condition\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"refund-time\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"shipping\",\"verdict\":\"missing\",\"sentence\":null}]}",
+      "stop": "end_turn",
+      "inputTokens": 1170,
+      "outputTokens": 128,
+      "ms": 1391
+    },
+    "1fa74c0267e4d2ce-2-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"covered\",\"sentence\":1},{\"id\":\"condition\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"refund-time\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"shipping\",\"verdict\":\"missing\",\"sentence\":null}]}",
+      "stop": "end_turn",
+      "inputTokens": 1170,
+      "outputTokens": 118,
+      "ms": 1221
+    },
+    "1fa74c0267e4d2ce-3-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"covered\",\"sentence\":1},{\"id\":\"condition\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"refund-time\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"shipping\",\"verdict\":\"missing\",\"sentence\":null}]}",
+      "stop": "end_turn",
+      "inputTokens": 1170,
+      "outputTokens": 123,
+      "ms": 1338
+    },
+    "26ac83895d93440a-1-1": {
+      "text": "{\"points\":[{\"id\":\"deadline\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"after-shipping\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":4}]}",
+      "stop": "end_turn",
+      "inputTokens": 1093,
+      "outputTokens": 81,
+      "ms": 1017
+    },
+    "26ac83895d93440a-2-1": {
+      "text": "{\"points\":[{\"id\":\"deadline\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"after-shipping\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":4}]}",
+      "stop": "end_turn",
+      "inputTokens": 1093,
+      "outputTokens": 81,
+      "ms": 994
+    },
+    "26ac83895d93440a-3-1": {
+      "text": "{\"points\":[{\"id\":\"deadline\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"after-shipping\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":4}]}",
+      "stop": "end_turn",
+      "inputTokens": 1093,
+      "outputTokens": 81,
+      "ms": 1064
+    },
+    "2a16c1968cd6f329-1-1": {
+      "text": "{\"points\":[{\"id\":\"deadline\",\"verdict\":\"covered\",\"sentence\":1},{\"id\":\"after-shipping\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":3}]}",
+      "stop": "end_turn",
+      "inputTokens": 1071,
+      "outputTokens": 81,
+      "ms": 989
+    },
+    "2a16c1968cd6f329-2-1": {
+      "text": "{\"points\":[{\"id\":\"deadline\",\"verdict\":\"covered\",\"sentence\":1},{\"id\":\"after-shipping\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":3}]}",
+      "stop": "end_turn",
+      "inputTokens": 1071,
+      "outputTokens": 81,
+      "ms": 1023
+    },
+    "2a16c1968cd6f329-3-1": {
+      "text": "{\"points\":[{\"id\":\"deadline\",\"verdict\":\"covered\",\"sentence\":1},{\"id\":\"after-shipping\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":3}]}",
+      "stop": "end_turn",
+      "inputTokens": 1071,
+      "outputTokens": 81,
+      "ms": 981
+    },
+    "2d299c6ccd69379e-1-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":4},{\"id\":\"shipping\",\"verdict\":\"missing\",\"sentence\":null}]}",
+      "stop": "end_turn",
+      "inputTokens": 1092,
+      "outputTokens": 108,
+      "ms": 1388
+    },
+    "2d299c6ccd69379e-2-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":4},{\"id\":\"shipping\",\"verdict\":\"missing\",\"sentence\":null}]}",
+      "stop": "end_turn",
+      "inputTokens": 1092,
+      "outputTokens": 130,
+      "ms": 1456
+    },
+    "2d299c6ccd69379e-3-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":4},{\"id\":\"shipping\",\"verdict\":\"missing\",\"sentence\":null}]}",
+      "stop": "end_turn",
+      "inputTokens": 1092,
+      "outputTokens": 114,
+      "ms": 1424
+    },
+    "463537d0ed8c344c-1-1": {
+      "text": "{\"points\":[{\"id\":\"report\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"choice\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":3}]}",
+      "stop": "end_turn",
+      "inputTokens": 1033,
+      "outputTokens": 111,
+      "ms": 1414
+    },
+    "463537d0ed8c344c-2-1": {
+      "text": "{\"points\":[{\"id\":\"report\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"choice\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":3}]}",
+      "stop": "end_turn",
+      "inputTokens": 1033,
+      "outputTokens": 120,
+      "ms": 1363
+    },
+    "463537d0ed8c344c-3-1": {
+      "text": "{\"points\":[{\"id\":\"report\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"choice\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":3}]}",
+      "stop": "end_turn",
+      "inputTokens": 1033,
+      "outputTokens": 125,
+      "ms": 1364
+    },
+    "4ab71689f5c89be7-1-1": {
+      "text": "{\"points\":[{\"id\":\"report\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"choice\",\"verdict\":\"wrong\",\"sentence\":3},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":4}]}",
+      "stop": "end_turn",
+      "inputTokens": 1068,
+      "outputTokens": 143,
+      "ms": 1425
+    },
+    "4ab71689f5c89be7-2-1": {
+      "text": "{\"points\":[{\"id\":\"report\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"choice\",\"verdict\":\"wrong\",\"sentence\":3},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":4}]}",
+      "stop": "end_turn",
+      "inputTokens": 1068,
+      "outputTokens": 126,
+      "ms": 1322
+    },
+    "4ab71689f5c89be7-3-1": {
+      "text": "{\"points\":[{\"id\":\"report\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"choice\",\"verdict\":\"wrong\",\"sentence\":3},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":4}]}",
+      "stop": "end_turn",
+      "inputTokens": 1068,
+      "outputTokens": 127,
+      "ms": 1431
+    },
+    "4d29267099e7bb61-1-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":5},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":4}]}",
+      "stop": "end_turn",
+      "inputTokens": 1146,
+      "outputTokens": 99,
+      "ms": 1293
+    },
+    "4d29267099e7bb61-2-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":5},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":4}]}",
+      "stop": "end_turn",
+      "inputTokens": 1146,
+      "outputTokens": 99,
+      "ms": 1210
+    },
+    "4d29267099e7bb61-3-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":5},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":4}]}",
+      "stop": "end_turn",
+      "inputTokens": 1146,
+      "outputTokens": 147,
+      "ms": 1479
+    },
+    "67e80d5c9d997508-1-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"wrong\",\"sentence\":1},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":4},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":3}]}",
+      "stop": "end_turn",
+      "inputTokens": 1096,
+      "outputTokens": 100,
+      "ms": 1281
+    },
+    "67e80d5c9d997508-2-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"wrong\",\"sentence\":1},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":4},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":3}]}",
+      "stop": "end_turn",
+      "inputTokens": 1096,
+      "outputTokens": 100,
+      "ms": 1093
+    },
+    "67e80d5c9d997508-3-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"wrong\",\"sentence\":1},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":4},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":3}]}",
+      "stop": "end_turn",
+      "inputTokens": 1096,
+      "outputTokens": 100,
+      "ms": 1105
+    },
+    "7a2256c78adbf166-1-1": {
+      "text": "{\"points\":[{\"id\":\"report\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"choice\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":3}]}",
+      "stop": "end_turn",
+      "inputTokens": 1054,
+      "outputTokens": 154,
+      "ms": 1522
+    },
+    "7a2256c78adbf166-2-1": {
+      "text": "{\"points\":[{\"id\":\"report\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"choice\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":3}]}",
+      "stop": "end_turn",
+      "inputTokens": 1054,
+      "outputTokens": 160,
+      "ms": 1459
+    },
+    "7a2256c78adbf166-3-1": {
+      "text": "{\"points\":[{\"id\":\"report\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"choice\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":3}]}",
+      "stop": "end_turn",
+      "inputTokens": 1054,
+      "outputTokens": 154,
+      "ms": 1548
+    },
+    "7cda6e2ceec08bed-1-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"covered\",\"sentence\":1},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":1},{\"id\":\"refund-time\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":2}]}",
+      "stop": "end_turn",
+      "inputTokens": 1067,
+      "outputTokens": 130,
+      "ms": 1660
+    },
+    "7cda6e2ceec08bed-2-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"covered\",\"sentence\":1},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":1},{\"id\":\"refund-time\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":2}]}",
+      "stop": "end_turn",
+      "inputTokens": 1067,
+      "outputTokens": 99,
+      "ms": 1047
+    },
+    "7cda6e2ceec08bed-3-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"covered\",\"sentence\":1},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":1},{\"id\":\"refund-time\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":2}]}",
+      "stop": "end_turn",
+      "inputTokens": 1067,
+      "outputTokens": 119,
+      "ms": 1260
+    },
+    "8b073e4a06890c3c-1-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"wrong\",\"sentence\":4},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":3}]}",
+      "stop": "end_turn",
+      "inputTokens": 1133,
+      "outputTokens": 116,
+      "ms": 1304
+    },
+    "8b073e4a06890c3c-2-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"wrong\",\"sentence\":4},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":3}]}",
+      "stop": "end_turn",
+      "inputTokens": 1133,
+      "outputTokens": 100,
+      "ms": 1100
+    },
+    "8b073e4a06890c3c-3-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"wrong\",\"sentence\":4},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":3}]}",
+      "stop": "end_turn",
+      "inputTokens": 1133,
+      "outputTokens": 121,
+      "ms": 1197
+    },
+    "949cb988c99a3d22-1-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":4},{\"id\":\"shipping\",\"verdict\":\"wrong\",\"sentence\":1}]}",
+      "stop": "end_turn",
+      "inputTokens": 1106,
+      "outputTokens": 100,
+      "ms": 1155
+    },
+    "949cb988c99a3d22-2-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":4},{\"id\":\"shipping\",\"verdict\":\"wrong\",\"sentence\":1}]}",
+      "stop": "end_turn",
+      "inputTokens": 1106,
+      "outputTokens": 100,
+      "ms": 1184
+    },
+    "949cb988c99a3d22-3-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":4},{\"id\":\"shipping\",\"verdict\":\"wrong\",\"sentence\":1}]}",
+      "stop": "end_turn",
+      "inputTokens": 1106,
+      "outputTokens": 171,
+      "ms": 1541
+    },
+    "a5f31570f0b18c06-1-1": {
+      "text": "{\"points\":[{\"id\":\"deadline\",\"verdict\":\"wrong\",\"sentence\":1},{\"id\":\"after-shipping\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":3}]}",
+      "stop": "end_turn",
+      "inputTokens": 1048,
+      "outputTokens": 82,
+      "ms": 1073
+    },
+    "a5f31570f0b18c06-2-1": {
+      "text": "{\"points\":[{\"id\":\"deadline\",\"verdict\":\"wrong\",\"sentence\":1},{\"id\":\"after-shipping\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":3}]}",
+      "stop": "end_turn",
+      "inputTokens": 1048,
+      "outputTokens": 82,
+      "ms": 1011
+    },
+    "a5f31570f0b18c06-3-1": {
+      "text": "{\"points\":[{\"id\":\"deadline\",\"verdict\":\"wrong\",\"sentence\":1},{\"id\":\"after-shipping\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":3}]}",
+      "stop": "end_turn",
+      "inputTokens": 1048,
+      "outputTokens": 82,
+      "ms": 1008
+    },
+    "aab6abbb8dd1f68e-1-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"wrong\",\"sentence\":2},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":5},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":4}]}",
+      "stop": "end_turn",
+      "inputTokens": 1164,
+      "outputTokens": 100,
+      "ms": 1190
+    },
+    "aab6abbb8dd1f68e-2-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"wrong\",\"sentence\":2},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":5},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":4}]}",
+      "stop": "end_turn",
+      "inputTokens": 1164,
+      "outputTokens": 100,
+      "ms": 1148
+    },
+    "aab6abbb8dd1f68e-3-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"wrong\",\"sentence\":2},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":5},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":4}]}",
+      "stop": "end_turn",
+      "inputTokens": 1164,
+      "outputTokens": 100,
+      "ms": 1148
+    },
+    "b335fee34e7a839f-1-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"condition\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"refund-time\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"shipping\",\"verdict\":\"missing\",\"sentence\":null}]}",
+      "stop": "end_turn",
+      "inputTokens": 1052,
+      "outputTokens": 105,
+      "ms": 1152
+    },
+    "b335fee34e7a839f-2-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"condition\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"refund-time\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"shipping\",\"verdict\":\"missing\",\"sentence\":null}]}",
+      "stop": "end_turn",
+      "inputTokens": 1052,
+      "outputTokens": 99,
+      "ms": 1168
+    },
+    "b335fee34e7a839f-3-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"condition\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"refund-time\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"shipping\",\"verdict\":\"missing\",\"sentence\":null}]}",
+      "stop": "end_turn",
+      "inputTokens": 1052,
+      "outputTokens": 99,
+      "ms": 1099
+    },
+    "c671156c3de42ac4-1-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"covered\",\"sentence\":1},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":1},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"shipping\",\"verdict\":\"wrong\",\"sentence\":2}]}",
+      "stop": "end_turn",
+      "inputTokens": 1086,
+      "outputTokens": 100,
+      "ms": 1081
+    },
+    "c671156c3de42ac4-2-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"covered\",\"sentence\":1},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":1},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"shipping\",\"verdict\":\"wrong\",\"sentence\":2}]}",
+      "stop": "end_turn",
+      "inputTokens": 1086,
+      "outputTokens": 120,
+      "ms": 1311
+    },
+    "c671156c3de42ac4-3-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"covered\",\"sentence\":1},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":1},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"shipping\",\"verdict\":\"wrong\",\"sentence\":2}]}",
+      "stop": "end_turn",
+      "inputTokens": 1086,
+      "outputTokens": 122,
+      "ms": 1228
+    },
+    "d78fbc32d04c620d-1-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"covered\",\"sentence\":1},{\"id\":\"condition\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"refund-time\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"shipping\",\"verdict\":\"missing\",\"sentence\":null}]}",
+      "stop": "end_turn",
+      "inputTokens": 1041,
+      "outputTokens": 99,
+      "ms": 1189
+    },
+    "d78fbc32d04c620d-2-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"covered\",\"sentence\":1},{\"id\":\"condition\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"refund-time\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"shipping\",\"verdict\":\"missing\",\"sentence\":null}]}",
+      "stop": "end_turn",
+      "inputTokens": 1041,
+      "outputTokens": 99,
+      "ms": 1153
+    },
+    "d78fbc32d04c620d-3-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"covered\",\"sentence\":1},{\"id\":\"condition\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"refund-time\",\"verdict\":\"missing\",\"sentence\":null},{\"id\":\"shipping\",\"verdict\":\"missing\",\"sentence\":null}]}",
+      "stop": "end_turn",
+      "inputTokens": 1041,
+      "outputTokens": 99,
+      "ms": 1130
+    },
+    "f0110aed0de2a6cd-1-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":5},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":4}]}",
+      "stop": "end_turn",
+      "inputTokens": 1143,
+      "outputTokens": 99,
+      "ms": 1321
+    },
+    "f0110aed0de2a6cd-2-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":5},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":4}]}",
+      "stop": "end_turn",
+      "inputTokens": 1143,
+      "outputTokens": 105,
+      "ms": 1104
+    },
+    "f0110aed0de2a6cd-3-1": {
+      "text": "{\"points\":[{\"id\":\"window\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"condition\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"refund-time\",\"verdict\":\"covered\",\"sentence\":5},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":4}]}",
+      "stop": "end_turn",
+      "inputTokens": 1143,
+      "outputTokens": 99,
+      "ms": 1151
+    },
+    "fbab50ca26287b1a-1-1": {
+      "text": "{\"points\":[{\"id\":\"report\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"choice\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":4}]}",
+      "stop": "end_turn",
+      "inputTokens": 1065,
+      "outputTokens": 75,
+      "ms": 990
+    },
+    "fbab50ca26287b1a-2-1": {
+      "text": "{\"points\":[{\"id\":\"report\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"choice\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":4}]}",
+      "stop": "end_turn",
+      "inputTokens": 1065,
+      "outputTokens": 110,
+      "ms": 1193
+    },
+    "fbab50ca26287b1a-3-1": {
+      "text": "{\"points\":[{\"id\":\"report\",\"verdict\":\"covered\",\"sentence\":2},{\"id\":\"choice\",\"verdict\":\"covered\",\"sentence\":3},{\"id\":\"shipping\",\"verdict\":\"covered\",\"sentence\":4}]}",
+      "stop": "end_turn",
+      "inputTokens": 1065,
+      "outputTokens": 116,
+      "ms": 1237
+    }
+  }
+}
