@@ -29,17 +29,17 @@ The model is one step. Code runs before it, after it, and makes the decision.
 
 ```mermaid
 flowchart TD
-  input["Customer's message and reply"] --> size{{"Empty or too long?"}}
-  size -- yes --> unchecked["NOT CHECKED<br/>a person reads it"]
-  size -- no --> prepare["Hide personal data<br/>and number the sentences"]
-  prepare --> model["Model gives one verdict<br/>for each rule"]
-  model --> format{{"Can the answer be used?"}}
-  format -- "no, first time" --> model
-  format -- "no, second time" --> unchecked
-  format -- yes --> proof["Copy the sentence<br/>that proves each verdict"]
-  proof --> decision{{"Every rule covered?"}}
+  input["Support reply"] --> size(["Size is ok?"])
+  size -- no --> unchecked["NOT CHECKED<br/>for a person"]
+  size -- yes --> prepare["Hide personal<br/>data"]
+  prepare --> model["Model judges<br/>each rule"]
+  model --> format(["Usable answer?"])
+  format -- "no, retry once" --> model
+  format -- "no, again" --> unchecked
+  format -- yes --> proof["Copy the proof<br/>from the reply"]
+  proof --> decision(["All covered?"])
   decision -- yes --> send["SEND"]
-  decision -- no --> hold["HOLD<br/>a person fixes it"]
+  decision -- no --> hold["HOLD<br/>for a person"]
 
   style model fill:#3566dc,color:#fff,stroke:#3566dc
 ```
