@@ -126,6 +126,10 @@ case and paid only for that one again.
 All three passed, so the project uses Haiku, the cheapest one. These cases are
 enough to approve a model but not to rank them. The next ones need to be harder.
 
+Passing here says nothing about other tasks. I have a private project that
+compares an explanation with a source text, and Haiku failed its eval, so that
+one uses Sonnet. The numbers are on [my site](https://samuelventura.dev/work/ai-setup).
+
 ## Limits
 
 - The store, its rules and every message here are made up.
